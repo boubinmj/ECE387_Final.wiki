@@ -53,6 +53,8 @@ In this application, the RF Link Receiver is used to receive transmission from t
 
 ###Micro SD Card Reader Module
 
-The OpenR Micro SD card module is designed to save the state of the door over time to the SD card so that it can be referenced by OpenR users.  
+The OpenR Micro SD card module is designed to save the state of the door over time to the SD card so that it can be referenced by OpenR users. 
+
+[Source Page](http://www.kr4.us/rf-link-transmitter-434mhz.html?gclid=COmem96Py8wCFQ-raQodZMoKcQ)
 
 ![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/sd.jpg)
