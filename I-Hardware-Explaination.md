@@ -45,4 +45,4 @@ Receiver Name: SparkFun RF Data Link Receiver 434 MHz
 
 In this application, the RF Link Receiver is used to receive transmission from the Transmitter Node from roughly 200ft away.  Unlike the transmitter module, the receiver module is simply powered by the Arduino Uno's onboard power because the operating voltage of the receiver has little effect on the success of the transmission.
 
-![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/receiver.png)
+![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/receiver.jpg)
