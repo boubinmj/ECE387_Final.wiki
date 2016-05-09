@@ -19,6 +19,20 @@ In this particular application, the transmitter is powered by a 9V batter to ach
 [Source Page](http://www.kr4.us/rf-link-transmitter-434mhz.html?gclid=COmem96Py8wCFQ-raQodZMoKcQ)
 
 ![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/RF_Transmitter.jpg)
+
+###Power
+
+Power Supply: 9V battery
+
+As stated in the transmitter section, 9V power is needed to provide the necessary signal strength for this application.  9V power is also convenient to use for this application because the transmitter node sits outside, and it has limited access to an AC wall power outlet.
+
+###Switch
+
+Switch Name: Magnetic Door Switch
+
+This simple Door switch is used to determine whether the door is open or closed.  It is connected to the Arduino Uno's 5V power supply at the positive end, and the one Arduino Uno's Digital I/O pin at the input end.  If the switch is closed, the I/O pin will read 5V.  If the switch is open, the I/O pin will read 0V.
+
+![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/DoorSwitch.jpg)
 ***
 
 ##Receiver Node
