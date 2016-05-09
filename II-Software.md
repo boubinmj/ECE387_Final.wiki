@@ -2,7 +2,7 @@
 
 The flow chart in the figure below is a high level description of the logic that drives the Transmitter Node
 
-![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/Flow_T.PNG)
+![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/Flow_Tran.PNG)
 
 ###Transmission
 
