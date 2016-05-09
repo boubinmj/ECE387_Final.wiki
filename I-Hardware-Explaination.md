@@ -5,4 +5,4 @@
 
 ##Receiver Node
 
-![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/ReceiverNode.png)
+![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/Receiver.png)
