@@ -30,3 +30,7 @@ Below the decode() method can be seen.  This method decodes the message that has
 
 The decode method parses through the data which is deliver as a char*.  It uses the strtok method with '/' as the deliminator to separate each char of sensor data from the other.  The loop seen below stores each parsed char* into a cell of a char** so that each char* is stored independently.  Then the method uses the atoi function to cast the char values to their integer values (not ASCII).  The integers are then stored into global variables that do not need to be returned.
 
+The decodeMsg() method can be seen in the two figures below.
+
+![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/decode1.PNG)
+![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/decode2.PNG)
