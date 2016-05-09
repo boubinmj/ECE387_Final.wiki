@@ -21,3 +21,12 @@ The code that formats the method can be viewed below.
 ***
 
 ##Receiver Node
+
+###Received Message
+
+Below the decode() method can be seen.  This method decodes the message that has been received by the RF receiver on the receiver node.  The receiver takes in the data in the form:
+
+| 'x' | '/' | open/closed | '/' | 'x' |
+
+The decode method parses through the data which is deliver as a char*.  It uses the strtok method with '/' as the deliminator to separate each char of sensor data from the other.  The loop seen below stores each parsed char* into a cell of a char** so that each char* is stored independently.  Then the method uses the atoi function to cast the char values to their integer values (not ASCII).  The integers are then stored into global variables that do not need to be returned.
+
