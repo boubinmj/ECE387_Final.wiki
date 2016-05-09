@@ -34,3 +34,15 @@ The decodeMsg() method can be seen in the two figures below.
 
 ![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/Decode1.PNG)
 ![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/decode2.PNG)
+
+###Micro SD Card Logging
+
+The OpenR Node uses the Arduino SD library to write data to a text file that can be viewed by users.  The SD card only logs data to a file when the door is open and OpenR is receiving a valid transmission from the transmitter node.
+
+Data is logged each second when the door is open.  The program records how many seconds the door has been open for and whether or not the number of seconds is deemed a dangerous amount of time for the door to be open.  A method used to record data to the Micro SD card can be seen in the figure below.
+
+![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/yellow.PNG)
+
+In the figure below, an example of the text format of the text file recorded onto the Micro SD card can be seen.
+
+![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/sdText.PNG)
