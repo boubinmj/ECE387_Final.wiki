@@ -2,9 +2,9 @@
 
 OpenR is a home automation device that can help you share space safely with your housemates
 
-###1. What is OpenR?
-###2. What problem does OpenR solve?
-###3. How does OpenR work toward its goals?
+1. What is OpenR?
+2. What problem does OpenR solve?
+3. How does OpenR work toward its goals?
 
 ##What is OpenR?
 
