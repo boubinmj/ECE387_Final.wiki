@@ -41,6 +41,10 @@ This simple Door switch is used to determine whether the door is open or closed.
 
 ###Receiver Module
 
+The OpenR receiver is also controlled by an Arduino Uno, and it supports and RF receiver module, a Micro SD Card Module, and 2 LEDs.
+
+The circuit diagram of the Receiver Node can be seen below.
+
 Receiver Name: SparkFun RF Data Link Receiver 434 MHz
 
 In this application, the RF Link Receiver is used to receive transmission from the Transmitter Node from roughly 200ft away.  Unlike the transmitter module, the receiver module is simply powered by the Arduino Uno's onboard power because the operating voltage of the receiver has little effect on the success of the transmission.
