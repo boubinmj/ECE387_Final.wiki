@@ -49,12 +49,16 @@ Receiver Name: SparkFun RF Data Link Receiver 434 MHz
 
 In this application, the RF Link Receiver is used to receive transmission from the Transmitter Node from roughly 200ft away.  Unlike the transmitter module, the receiver module is simply powered by the Arduino Uno's onboard power because the operating voltage of the receiver has little effect on the success of the transmission.
 
+[Source Page](https://www.sparkfun.com/products/10532)
+
 ![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/receiver.jpg)
 
 ###Micro SD Card Reader Module
 
+[Source Page](http://www.geeetech.com/wiki/index.php/Arduino_SD_card_Module)
+
 The OpenR Micro SD card module is designed to save the state of the door over time to the SD card so that it can be referenced by OpenR users. 
 
-[Source Page](http://www.kr4.us/rf-link-transmitter-434mhz.html?gclid=COmem96Py8wCFQ-raQodZMoKcQ)
+
 
 ![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/sd.jpg)
