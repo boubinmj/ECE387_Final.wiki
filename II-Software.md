@@ -1,5 +1,9 @@
 ##Transmitter Node
 
+The flow chart in the figure below is a high level description of the logic that drives the Transmitter Node
+
+![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/Flow_T.PNG)
+
 ###Transmission
 
 The RF transmitter module uses the VirtualWire class to transmit one char array of type char* each second.  The door state is stored in the msg variable and formatted with a protocol that is specific to OpenR.  
@@ -22,6 +26,9 @@ The code that formats the method can be viewed below.
 
 ##Receiver Node
 
+The Flow Chart in the figure below is a high level description of a the logic that drives the receiver node.
+
+![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/Flow_R.PNG)
 ###Received Message
 
 Below the decode() method can be seen.  This method decodes the message that has been received by the RF receiver on the receiver node.  The receiver takes in the data in the form:
