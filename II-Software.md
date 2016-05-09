@@ -6,7 +6,7 @@ The RF transmitter module uses the VirtualWire class to transmit one char array 
 
 The code that utilizes the Virtual Wire Class to transmit the data can be seen in the figure below.
 
-![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/Transmission.png)
+![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/Transmission.jpg)
 
 ###Data Formatting
 
