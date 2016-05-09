@@ -32,5 +32,5 @@ The decode method parses through the data which is deliver as a char*.  It uses 
 
 The decodeMsg() method can be seen in the two figures below.
 
-![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/decode1.PNG)
+![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/Decode1.PNG)
 ![](https://github.com/boubinmj/ECE387_Final/blob/master/Images/decode2.PNG)
