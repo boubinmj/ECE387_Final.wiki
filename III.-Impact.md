@@ -1,1 +1,1 @@
-Impact/Purpose
+OpenR's purpose is to protect common areas in larger homes that could be vulnerable to damages due to negligence and lack of visibility.  On it's own, OpenR is a very specific application that might even seem like it doesn't apply to every home owner or renter, but it aims to be an integral part of every integrated smart home.  There are countless aspects of a home that could rely on OpenR to track their usage.  OpenR could be used to track refrigerator door metrics to optimize electricity usage.
