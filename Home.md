@@ -6,6 +6,8 @@ OpenR is a home automation device that can help you share space safely with your
 2. What problem does OpenR solve?
 3. How does OpenR work toward its goals?
 
+[![AgriTRAK](https://github.com/boubinmj/AgriTRAK/blob/master/Images/video.PNG)](https://www.youtube.com/watch?v=9VE6CyKJmpY)
+
 ##What is OpenR?
 
 OpenR is a system designed to be a part of a home automation system that monitors one specific door in a home.  It allows a user to view the state of the door remotely and gives the user insight as to how long the door has been open.  In addition to displaying real time information, OpenR logs door metrics to an SD card when the door is open.  
