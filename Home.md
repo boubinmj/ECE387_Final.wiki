@@ -6,7 +6,7 @@ OpenR is a home automation device that can help you share space safely with your
 2. What problem does OpenR solve?
 3. How does OpenR work toward its goals?
 
-[![AgriTRAK](https://github.com/boubinmj/AgriTRAK/blob/master/Images/video.PNG)](https://www.youtube.com/watch?v=9VE6CyKJmpY)
+[![OpenR](https://github.com/boubinmj/AgriTRAK/blob/master/Images/video.PNG)](https://www.youtube.com/watch?v=9VE6CyKJmpY)
 
 ##What is OpenR?
 
