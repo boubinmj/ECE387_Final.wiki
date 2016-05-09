@@ -12,7 +12,9 @@ The Arduino Uno is one of Arduino's most standard microcontrollers.  It is used 
 
 ###Transmitter
 
-Transmitter Name: Sparkfun RF Link Transmitter
+Transmitter Name: Sparkfun RF Link Transmitter 434MHz
+
+In this particular application, the transmitter is powered by a 9V batter to achieve maximum signal strength.  For this installation of OpenR, the signal needs to propagate nearly 200ft.  The transmitter is rated to send accurate transmission for up to 500ft in good weather conditions if it is powered by a 12V power source.
 
 [Source Page](http://www.kr4.us/rf-link-transmitter-434mhz.html?gclid=COmem96Py8wCFQ-raQodZMoKcQ)
 
